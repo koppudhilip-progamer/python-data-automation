@@ -1,31 +1,87 @@
 # Python Data Automation
 
-A Python-based CSV cleaning and data quality tool.
+A lightweight Python CSV cleaning and data quality analysis tool.
 
 ## Features
+
 - CSV file processing
-- Header normalization
-- Duplicate removal
+- Automatic header normalization
+- Duplicate record removal
 - Missing value detection
-- JSON report generation
-- Automated unit testing
+- Required column validation
+- Basic email format validation
+- Data quality score calculation
+- JSON quality reports
+- Custom output paths
+- Input file overwrite protection
+- Clear command-line errors
+- Automated unit tests
 
 ## Requirements
-- Python 3
-- No external libraries
 
-## Run
+- Python 3.10 or newer
+- No external Python packages
 
-python data_cleaner.py sample_data.csv
+## Installation
 
-## Test
+    git clone https://github.com/koppudhilip-progamer/python-data-automation.git
+    cd python-data-automation
 
-python -m unittest -v
+## Usage
+
+Basic:
+
+    python data_cleaner.py sample_data.csv
+
+Custom output:
+
+    python data_cleaner.py sample_data.csv --out cleaned.csv --report report.json
+
+Custom required columns:
+
+    python data_cleaner.py sample_data.csv --required full_name,email_address
+
+Help:
+
+    python data_cleaner.py --help
+
+Version:
+
+    python data_cleaner.py --version
+
+## Testing
+
+    python -m unittest -v
+
+## Project Structure
+
+    python-data-automation/
+    ├── data_cleaner.py
+    ├── test_data_cleaner.py
+    ├── sample_data.csv
+    ├── README.md
+    └── .gitignore
+
+## Technology
+
+- Python
+- CSV and JSON
+- Regular expressions
+- Argparse
+- Unittest
+
+## Limitations
+
+- Email validation checks format only.
+- It does not verify whether an email mailbox exists.
+- The quality score measures nonblank and valid cells, not overall business correctness.
 
 ## Developer
+
+Dhilip Koppu
 Diploma ECE Student
-Python Beginner Portfolio
 India
 
-## Project Type
-Educational and internship portfolio project.
+## Project Purpose
+
+Educational, portfolio and practical Python data automation project.

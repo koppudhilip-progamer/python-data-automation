@@ -4,3 +4,7 @@ __pycache__/
 venv/
 cleaned_data.csv
 report.json
+# M03.2 generated outputs
+m032_cleaned.csv
+m032_report.json
+cleaned.csv
